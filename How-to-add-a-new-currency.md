@@ -2,7 +2,7 @@ Here is how to add a new currency to WalletGenerator.net. This how-to is suffici
 
 Why should you do that ? We are not a company, just two regular guys having fun on a side project. We have a regular job and it's not always easy to find time to work on it. As you will see, it's not that technical, but time consuming. Also, if we spend less time on adding new currencies, we will be able to spend it on new features.
 
-Before starting, keep in mind that there is some currency that we cannot support. If the developers made some change in the address format, we won’t hack the crypto core of the project and taking the risk to tamper the security of the others currencies.
+Before starting, keep in mind that there is some currency that we cannot support. If the developers made some change in the address format, we won’t hack the crypto core of the project and take the risk to tamper the security of the others currencies.
 
 ## Step one: download a local copy of the website
 
@@ -35,15 +35,15 @@ There is already a bunch of design variation in the _wallets_ directory. Choose 
 
 ## Step five: Assemble the pieces
 
-You can now edit the _src/janin.currency.js_ file and add your currency in the janin.currencies array in the good alphabetical position:
+You can now edit the _src/janin.currency.js_ file and add your currency in the janin.currencies array at the end of the file, in the good alphabetical position:
 `janin.currency.createCurrency ("MyAwesomeCurrency",0x1e, 0x9e, "", "" , ""),`
 
 The first parameter is the name of your currency (it should be the same as the filenames you used, but capitalized as you like).
-The second parameter is the **network version** you found earlier
-The third parameter is the **private key prefix** you found earlier
+The second parameter is the **network version** you found earlier.
+The third parameter is the **private key prefix** you found earlier.
 Let the other parameters blank for now.
 
-You now need to build the website. If you have grunt (http://gruntjs.com/) installed, you can just run the `grunt` command. Otherwise, you can copy your code line directly in the root _index.html_ file in the dame position (beware, it's a big file).
+You now need to build the website. If you have grunt (http://gruntjs.com/) installed, you can just run the `grunt` command. Otherwise, you can copy your code line directly in the root _index.html_ file in the dame position (beware, it's a big file, find your way with Ctrl+F "createCurrency").
 
 ## Step six: Find the two other values.
 
