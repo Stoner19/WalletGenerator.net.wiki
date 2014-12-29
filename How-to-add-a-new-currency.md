@@ -11,7 +11,8 @@ Each currency use a specific prefix in both public address and WIF private key a
 1. Download and run a wallet software for your currency
 2. Copy a public address (usually in the "receive" tab)
 3. Go to https://walletgenerator.net/ and open the development tools (usually F12) and go to the javascript console.
-
+4. Run the following command with the adress you just copied:
+`"0x"+Bitcoin.Address.decodeString('DJYXr7uhXYVNoWnYxtvihJNHvzWXBZfG9G')[0].toString(16)`
 
 
 
