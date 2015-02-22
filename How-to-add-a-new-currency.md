@@ -2,7 +2,8 @@ Here is how to add a new currency to WalletGenerator.net. This how-to is suffici
 
 Why should you do that ? We are not a company, just two regular guys having fun on a side project. We have a regular job and it's not always easy to find time to work on it. As you will see, it's not that technical, but time consuming. Also, if we spend less time on adding new currencies, we will be able to spend it on new features.
 
-Before starting, keep in mind that there is some currency that we cannot support. If the developers made some change in the address format, we won’t hack the crypto core of the project and take the risk to tamper the security of the others currencies.
+Before starting, keep in mind that there is some currency that we cannot support. If the developers made some change in the address format, we won’t hack the crypto core of the project and take the risk to tamper the security of the others currencies. At least the following cannot be supported:
+* GroestlCoin: use the Grøstl hash instead of SHA-256 for the checksum in the address
 
 ## Step one: download a local copy of the website
 
