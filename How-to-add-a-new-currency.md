@@ -44,7 +44,7 @@ The second parameter is the **network version** you found earlier.
 The third parameter is the **private key prefix** you found earlier.
 Let the other parameters blank for now.
 
-You now need to build the website. If you have grunt (http://gruntjs.com/) installed, you can just run the `grunt` command. Otherwise, you can copy your code line directly in the root _index.html_ file in the dame position (beware, it's a big file, find your way with Ctrl+F "createCurrency").
+You now need to build the website. If you have grunt (http://gruntjs.com/) installed, you can just run the `grunt` command. Otherwise, you can copy your code line directly in the root _index.html_ file in the same position (beware, it's a big file, find your way with Ctrl+F "createCurrency").
 
 ## Step six: Find the two other values.
 
