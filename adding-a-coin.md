@@ -16,9 +16,9 @@ Each currency use a specific prefix in both public address and WIF private key a
 Download and run a wallet software for your currency
 Copy a public address (usually in the "receive" tab)
 Go to https://walletgenerator.net/ or your local copy and open the development tools (usually F12) and go to the javascript console.
-Run the following command with the address you just copied: "0x"+Bitcoin.Address.decodeString('DJYXr7uhXYVNoWnYxtvihJNHvzWXBZfG9G')[0].toString(16) You should get a hexadecimal number like 0x1e. This is the network version. If you get an error, there is probably some changes in the address format and we won't be able to support it.
+Run the following command with the address you just copied: `"0x"+Bitcoin.Address.decodeString('DJYXr7uhXYVNoWnYxtvihJNHvzWXBZfG9G')[0].toString(16)` You should get a hexadecimal number like 0x1e. This is the network version. If you get an error, there is probably some changes in the address format and we won't be able to support it.
 Now, we will need a private key in Wallet Import Format (WIF). Go to your software wallet and find the console (usually in the Debug window). Now run the following command with your own public address: dumpprivkey DJYXr7uhXYVNoWnYxtvihJNHvzWXBZfG9G This is you private key.
-Go back to the javascript console on the website and run the following command with your private key: "0x"+Bitcoin.Base58.decode("6K2S1XZ2iAagtfMCMcp3PtuwiS2fAyvA9LfpaCYQGtjALCMaVbi")[0].toString(16) This is the private key prefix. Again, an error means "won't support".
+Go back to the javascript console on the website and run the following command with your private key: `"0x"+Bitcoin.Base58.decode("6K2S1XZ2iAagtfMCMcp3PtuwiS2fAyvA9LfpaCYQGtjALCMaVbi")[0].toString(16)` This is the private key prefix. Again, an error means "won't support".
 Step three: Find a good logo
 
 Find a good logo for your coin and resize it to 300x300 pixels. Save it as a PNG file and copy it in the logos directory. It's filename should be currency.png, all lowercase (ex: dogecoin.png).
